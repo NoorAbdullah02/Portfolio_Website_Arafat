@@ -40,10 +40,10 @@ export const experience = [
 export const publications = {
   2026: [
     {
-      title: "Data-Driven Performance Optimization of Lead-Free Na2SnBr6 and Sr3SbI3 Perovskite Solar Cells",
-      authors: "T. Ahamed, M. Dutta, M. M. Hasan Bappy, M. A. Hossain, T. Ahammed",
-      venue: "IEEE 2nd Int'l Conf. on Quantum Photonics, AI & Networking (QPAIN), Apr. 2026, pp. 1–6",
-      doi: "10.1109/qpain69676.2026.11546185",
+      title: "Performance optimization and machine learning-guided parameter sensitivity analysis of lead-free KGeCl3 perovskite solar cells",
+      authors: "T. Ahamed, M. M. H. Bappy, M. R. Islam, M. S. Uddin, M. A. Hossain, T. Ahammed",
+      venue: "RSC Advances, vol. 16, no. 10, pp. 8985–9011, 2026",
+      doi: "10.1039/d6ra00262e",
     },
     {
       title: "Design and Performance Evaluation of a Microstrip Patch Antenna for CubeSats Application",
@@ -52,10 +52,10 @@ export const publications = {
       doi: "10.1109/qpain69676.2026.11545808",
     },
     {
-      title: "Performance optimization and machine learning-guided parameter sensitivity analysis of lead-free KGeCl3 perovskite solar cells",
-      authors: "T. Ahamed, M. M. H. Bappy, M. R. Islam, M. S. Uddin, M. A. Hossain, T. Ahammed",
-      venue: "RSC Advances, vol. 16, no. 10, pp. 8985–9011, 2026",
-      doi: "10.1039/d6ra00262e",
+      title: "Data-Driven Performance Optimization of Lead-Free Na2SnBr6 and Sr3SbI3 Perovskite Solar Cells",
+      authors: "T. Ahamed, M. Dutta, M. M. Hasan Bappy, M. A. Hossain, T. Ahammed",
+      venue: "IEEE 2nd Int'l Conf. on Quantum Photonics, AI & Networking (QPAIN), Apr. 2026, pp. 1–6",
+      doi: "10.1109/qpain69676.2026.11546185",
     },
   ],
   2025: [
@@ -64,12 +64,6 @@ export const publications = {
       authors: "T. Tabassum, M. A. M. Pranto, M. N. Della, A. B. M. K. Hossain, M. A. Hossain, P. P. Debnath",
       venue: "IEEE 2nd Int'l Conf. on Computing, Applications and Systems (COMPAS), Oct. 2025, pp. 1–6",
       doi: "10.1109/compas67506.2025.11381873",
-    },
-    {
-      title: "Numerical Investigation of Highly Efficient Non-Toxic Buffer Layer for CdTeSe Solar Cell",
-      authors: "T. Ahamed, A. Rahman, M. S. Uddin, M. M. H. Bappy, T. Ahammed, M. A. Hossain",
-      venue: "Int'l Conf. on Electrical, Computer and Communication Engineering (ECCE), Feb. 2025, pp. 1–6",
-      doi: "10.1109/ecce64574.2025.11013190",
     },
     {
       title: "THz-BA: Terahertz Antenna Design for Biological Applications with a Focus on Riboflavin Detection",
@@ -82,6 +76,12 @@ export const publications = {
       authors: "M. Arafat Hossain, S. M. R. Islam",
       venue: "Proceedings of Int'l Conf. on Data Analytics and Insights, Springer Nature Singapore, 2025, pp. 1–13",
       doi: "10.1007/978-981-96-2329-7_1",
+    },
+    {
+      title: "Numerical Investigation of Highly Efficient Non-Toxic Buffer Layer for CdTeSe Solar Cell",
+      authors: "T. Ahamed, A. Rahman, M. S. Uddin, M. M. H. Bappy, T. Ahammed, M. A. Hossain",
+      venue: "Int'l Conf. on Electrical, Computer and Communication Engineering (ECCE), Feb. 2025, pp. 1–6",
+      doi: "10.1109/ecce64574.2025.11013190",
     },
   ],
   2024: [
@@ -133,11 +133,11 @@ export const publications = {
 };
 
 export const grants = [
-  { title: "Unraveling Human Suspicious Behavior with Deep Learning for Enhanced Detection and Analysis", status: "Under review · Q1 journal", fund: "BAUET Research Fund ICE-2", type: "review" },
   { title: "YOLO-Based Laryngeal Disease Detection: A Complete Dataset Preparation and Comprehensive Deep Learning Framework with Stratified Validation and Statistical Significance Analysis", status: "Under review · Q1 journal (first author)", fund: "BAUET Research Fund ICE-3", type: "review" },
   { title: "Screening Depression Among University Students Utilizing GHQ-12 and Machine Learning", status: "Published · Q1 journal", fund: "BAUET Research Fund ICE-1", type: "published" },
-  { title: "Design and Performance Evaluation of a Microstrip Patch Antenna for CubeSats Application", status: "Presented · IEEE QPAIN 2026", fund: "Self-funded research", type: "published" },
   { title: "Advancing Brain Stroke Prediction Through Attention-Based Neural Architectures for Temporal Data Analysis", status: "Presented · IEEE COMPAS 2025", fund: "Self-funded research", type: "published" },
+  { title: "Unraveling Human Suspicious Behavior with Deep Learning for Enhanced Detection and Analysis", status: "Under review · Q1 journal", fund: "BAUET Research Fund ICE-2", type: "review" },
+  { title: "Design and Performance Evaluation of a Microstrip Patch Antenna for CubeSats Application", status: "Presented · IEEE QPAIN 2026", fund: "Self-funded research", type: "published" },
 ];
 
 export const skills = {
@@ -147,10 +147,52 @@ export const skills = {
   languages: ["English", "Bangla"],
 };
 
+export const skillLinks = {
+  "CST Studio Suite": "https://www.3ds.com/products-services/simulia/products/cst-studio-suite/",
+  "Anaconda": "https://www.anaconda.com/",
+  "Jupyter Notebook": "https://jupyter.org/",
+  "Visual Studio": "https://visualstudio.microsoft.com/",
+  "IntelliJ IDEA": "https://www.jetbrains.com/idea/",
+  "VS Code": "https://code.visualstudio.com/",
+  "Proteus": "https://www.labcenter.com/",
+  "Origin": "https://www.originlab.com/Origin",
+  "CISCO Packet Tracer": "https://www.netacad.com/courses/packet-tracer",
+  "Word": "https://www.microsoft.com/microsoft-365/word",
+  "PowerPoint": "https://www.microsoft.com/microsoft-365/powerpoint",
+  "Excel": "https://www.microsoft.com/microsoft-365/excel",
+  "Python": "https://www.python.org/",
+  "Java": "https://www.oracle.com/java/",
+  "C/C++": "https://isocpp.org/",
+  "MATLAB": "https://www.mathworks.com/products/matlab.html",
+  "HTML/CSS/Bootstrap": "https://getbootstrap.com/",
+  "SQL": "https://en.wikipedia.org/wiki/SQL",
+  "LaTeX": "https://www.latex-project.org/",
+  "English": "https://en.wikipedia.org/wiki/English_language",
+  "Bangla": "https://en.wikipedia.org/wiki/Bengali_language"
+};
+
 export const projects = [
-  { tag: "01 / DEFENSE", title: "Surveillance drone design", desc: "A fast-moving drone with an aerodynamic body and blade profile, built for human tracking in naval or military defense contexts." },
-  { tag: "02 / ROBOTICS", title: "MARS rover robot — Nightshade", desc: "A rocker-bogie suspension rover with IoT-enabled tri-mode control via RF controller, Android app, and web dashboard." },
-  { tag: "03 / WEB", title: "E-commerce site — flowers & mobile phones", desc: "A standard, simple, user-friendly e-commerce interface designed for two distinct product categories." },
+  { 
+    tag: "01 / ROBOTICS", 
+    title: "MARS rover robot — Nightshade", 
+    desc: "A rocker-bogie suspension rover with IoT-enabled tri-mode control via RF controller, Android app, and web dashboard.",
+    tech: ["IoT", "RF Control", "Android App", "Web Dashboard", "Robotics"],
+    icon: "rover"
+  },
+  { 
+    tag: "02 / DEFENSE", 
+    title: "Surveillance drone design", 
+    desc: "A fast-moving drone with an aerodynamic body and blade profile, built for human tracking in naval or military defense contexts.",
+    tech: ["Aerodynamics", "SolidWorks", "CST Studio", "Image Processing", "Defense"],
+    icon: "drone"
+  },
+  { 
+    tag: "03 / WEB", 
+    title: "E-commerce site — flowers & mobile phones", 
+    desc: "A standard, simple, user-friendly e-commerce interface designed for two distinct product categories.",
+    tech: ["HTML/CSS", "Bootstrap", "Web Dev", "Database"],
+    icon: "shop"
+  },
 ];
 
 export const affiliations = [

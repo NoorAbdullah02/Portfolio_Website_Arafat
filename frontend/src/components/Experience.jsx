@@ -8,7 +8,7 @@ export default function Experience() {
     <section id="experience">
       <div className="wrap">
         <div className="eyebrow">Experience</div>
-        <h2 className="sec-title">Work history</h2>
+        <h2 className="sec-title">Work History</h2>
         <div className="fade" ref={fadeRef}>
           <Timeline items={experience} />
         </div>

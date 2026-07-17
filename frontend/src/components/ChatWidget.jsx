@@ -2,6 +2,19 @@ import { useState, useRef, useEffect } from "react";
 
 const API_URL = import.meta.env.VITE_API_URL || "http://localhost:4000";
 
+const ChatIcon = () => (
+  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.3" strokeLinecap="round" strokeLinejoin="round">
+    <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+  </svg>
+);
+
+const SendIcon = () => (
+  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
+    <line x1="22" y1="2" x2="11" y2="13" />
+    <polygon points="22 2 15 22 11 13 2 9 22 2" />
+  </svg>
+);
+
 export default function ChatWidget() {
   const [open, setOpen] = useState(false);
   const [messages, setMessages] = useState([
@@ -53,29 +66,47 @@ export default function ChatWidget() {
       {open && (
         <div className="chat-panel">
           <div className="chat-head">
-            <span>Ask about my research</span>
-            <button className="btn" style={{ padding: "2px 8px", border: "none" }} onClick={() => setOpen(false)} aria-label="Close chat">✕</button>
+            <div className="chat-head-info">
+              <span className="status-dot"></span>
+              <div>
+                <div className="chat-head-title">Arafat Assistant</div>
+                <div className="chat-head-subtitle">Online • Ask anything</div>
+              </div>
+            </div>
+            <button className="chat-close-btn" onClick={() => setOpen(false)} aria-label="Close chat">✕</button>
           </div>
           <div className="chat-body" ref={bodyRef}>
             {messages.map((m, i) => (
-              <div className={`chat-msg ${m.role === "user" ? "user" : "bot"}`} key={i}>{m.content}</div>
+              <div className={`chat-msg ${m.role === "user" ? "user" : "bot"}`} key={i}>
+                {m.content}
+              </div>
             ))}
-            {loading && <div className="chat-msg bot">Thinking…</div>}
+            {loading && (
+              <div className="chat-msg bot loading-dots-container">
+                <div className="loading-dots">
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                </div>
+              </div>
+            )}
           </div>
           <div className="chat-input-row">
             <input
               type="text"
-              placeholder="Type a question…"
+              placeholder="Ask a question..."
               value={input}
               onChange={(e) => setInput(e.target.value)}
               onKeyDown={handleKey}
             />
-            <button className="btn btn-primary" onClick={send} disabled={loading}>Send</button>
+            <button className="chat-send-btn" onClick={send} disabled={loading} aria-label="Send message">
+              <SendIcon />
+            </button>
           </div>
         </div>
       )}
       <button className="chat-bubble" onClick={() => setOpen(!open)} aria-label="Open AI chat">
-        {open ? "✕" : "AI"}
+        {open ? "✕" : <ChatIcon />}
       </button>
     </>
   );

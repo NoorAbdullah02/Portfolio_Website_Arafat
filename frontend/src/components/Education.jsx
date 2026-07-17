@@ -8,7 +8,7 @@ export default function Education() {
     <section id="education">
       <div className="wrap">
         <div className="eyebrow">Education</div>
-        <h2 className="sec-title">Academic record</h2>
+        <h2 className="sec-title">Academic Record</h2>
         <div className="fade" ref={fadeRef}>
           <Timeline items={education} />
         </div>
