@@ -15,6 +15,14 @@ const SendIcon = () => (
   </svg>
 );
 
+const SUGGESTIONS = [
+  "What are his research interests?",
+  "List his publications",
+  "Tell me about his education",
+  "What projects has he built?",
+  "How can I contact him?",
+];
+
 export default function ChatWidget() {
   const [open, setOpen] = useState(false);
   const [messages, setMessages] = useState([
@@ -28,8 +36,8 @@ export default function ChatWidget() {
     if (bodyRef.current) bodyRef.current.scrollTop = bodyRef.current.scrollHeight;
   }, [messages, open]);
 
-  const send = async () => {
-    const text = input.trim();
+  const send = async (overrideText) => {
+    const text = (typeof overrideText === "string" ? overrideText : input).trim();
     if (!text || loading) return;
     const nextMessages = [...messages, { role: "user", content: text }];
     setMessages(nextMessages);
@@ -61,6 +69,8 @@ export default function ChatWidget() {
     if (e.key === "Enter") send();
   };
 
+  const showSuggestions = messages.length === 1 && !loading;
+
   return (
     <>
       {open && (
@@ -88,6 +98,15 @@ export default function ChatWidget() {
                   <span></span>
                   <span></span>
                 </div>
+              </div>
+            )}
+            {showSuggestions && (
+              <div className="chat-suggestions">
+                {SUGGESTIONS.map((q) => (
+                  <button key={q} className="chat-suggestion" onClick={() => send(q)}>
+                    {q}
+                  </button>
+                ))}
               </div>
             )}
           </div>
