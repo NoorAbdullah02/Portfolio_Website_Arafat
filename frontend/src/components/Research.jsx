@@ -47,16 +47,14 @@ export default function Research({ filterTopic }) {
   const fadeRef = useFadeIn();
   const filteredGrants = grants.filter(g => matchesTopic(g, filterTopic));
 
-  // If a filter is active and no grants match, hide the section entirely
-  if (filterTopic && filteredGrants.length === 0) {
-    return null;
-  }
-
   return (
     <section id="research">
       <div className="wrap">
         <div className="eyebrow">Research</div>
         <h2 className="sec-title">Funded &amp; Self-Funded Work</h2>
+        {filterTopic && filteredGrants.length === 0 && (
+          <div className="no-results-msg">No funded research matches this topic.</div>
+        )}
         <div ref={fadeRef} className="fade stagger">
           {filteredGrants.map((g, i) => (
             <div className="grant-card spot" key={i}>

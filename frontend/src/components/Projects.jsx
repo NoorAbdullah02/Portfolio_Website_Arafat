@@ -77,16 +77,14 @@ export default function Projects({ filterTopic }) {
   const fadeRef = useFadeIn();
   const filteredProjects = projects.filter(p => matchesTopic(p, filterTopic));
 
-  // If a filter is active and no projects match, hide the section entirely
-  if (filterTopic && filteredProjects.length === 0) {
-    return null;
-  }
-
   return (
     <section id="projects">
       <div className="wrap">
         <div className="eyebrow">Projects</div>
         <h2 className="sec-title">Technical Projects</h2>
+        {filterTopic && filteredProjects.length === 0 && (
+          <div className="no-results-msg">No projects match this topic.</div>
+        )}
         <div className="proj-grid fade stagger" ref={fadeRef}>
           {filteredProjects.map((p) => (
             <div className="proj-card spot" key={p.title}>

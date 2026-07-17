@@ -145,7 +145,7 @@ h2.sec-title::after{
   background:linear-gradient(90deg, var(--amber), var(--cyan));
 }
 
-.hero{padding:76px 0 100px; position:relative; overflow:hidden;}
+.hero{padding:76px 0 40px; position:relative; overflow:hidden;}
 .herogrid{
   display:grid; grid-template-columns:1.15fr .85fr; gap:50px; align-items:center;
   grid-template-areas:"content photo";
