@@ -99,12 +99,6 @@ export const publications = {
       venue: "6th Int'l Conf. on Electrical Information and Communication Technology (EICT), Dec. 2023, pp. 1–6",
       doi: "10.1109/eict61409.2023.10427944",
     },
-    {
-      title: "Design and analysis of microstrip patch antenna with photonic band gap (PBG) structure for high-speed THz application",
-      authors: "S. M. Shamim, Y. Trabelsi, N. Arafin, N. K. Anushkannan, U. S. Dina, M. A. Hossain, N. Islam",
-      venue: "Optical and Quantum Electronics, vol. 55, no. 7, May 2023",
-      doi: "10.1007/s11082-023-04834-5",
-    },
   ],
   2022: [
     {
