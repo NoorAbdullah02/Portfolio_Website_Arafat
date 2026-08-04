@@ -56,7 +56,7 @@ export default function Hero() {
             </a>
           </div>
           <div className="hero-stats hero-rise d6">
-            <Stat value={13} suffix="+" label="Publications" />
+            <Stat value={12} suffix="+" label="Publications" />
             <Stat value={3} label="Theses" />
             <Stat value={5} suffix="+" label="Years teaching" />
             <Stat value={8} label="Research areas" />
