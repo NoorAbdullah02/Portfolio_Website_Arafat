@@ -67,11 +67,11 @@ export default function Nav({ theme, toggleTheme }) {
               <span className="navresume-label-short">CV ▾</span>
             </button>
             <div className="navresume-menu">
-              <a href="/ArafatSir.pdf" target="_blank" rel="noreferrer">
+              <a href="/CV_MD._ARAFAT_HOSSAIN.pdf" target="_blank" rel="noreferrer">
                 <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" style={{marginRight: '6px'}}><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
                 Preview CV
               </a>
-              <a href="/ArafatSir.pdf" download="CV_Md_Arafat_Hossain.pdf">
+              <a href="/CV_MD._ARAFAT_HOSSAIN.pdf" download="CV_Md_Arafat_Hossain.pdf">
                 <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" style={{marginRight: '6px'}}><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
                 Download CV
               </a>
@@ -96,10 +96,10 @@ export default function Nav({ theme, toggleTheme }) {
             <a key={href} href={href} onClick={() => setOpen(false)}>{label}</a>
           ))}
           <div className="mobile-resume-actions">
-            <a className="menu-resume-preview" href="/ArafatSir.pdf" target="_blank" rel="noreferrer" onClick={() => setOpen(false)}>
+            <a className="menu-resume-preview" href="/CV_MD._ARAFAT_HOSSAIN.pdf" target="_blank" rel="noreferrer" onClick={() => setOpen(false)}>
               Preview CV ↗
             </a>
-            <a className="menu-resume" href="/ArafatSir.pdf" download="CV_Md_Arafat_Hossain.pdf" onClick={() => setOpen(false)}>
+            <a className="menu-resume" href="/CV_MD._ARAFAT_HOSSAIN.pdf" download="CV_Md_Arafat_Hossain.pdf" onClick={() => setOpen(false)}>
               Download CV ↓
             </a>
           </div>
